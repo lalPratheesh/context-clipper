@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "context-clipper"
+version = "0.1.0"
+description = "Lightweight, framework-agnostic Python library for intelligent LLM context window management and memory heap packing."
+readme = "README.md"
+authors = [
+    { name = "OpenSource Contributor" }
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+keywords = ["llm", "context-window", "memory", "token-counter", "summarization", "openai", "anthropic"]
+requires-python = ">=3.8"
+dependencies = []
+
+[project.optional-dependencies]
+tiktoken = ["tiktoken>=0.5.0"]
+dev = [
+    "pytest>=7.0.0",
+    "tiktoken>=0.5.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/opensource/context-clipper"
+Repository = "https://github.com/opensource/context-clipper.git"
