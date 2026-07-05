@@ -35,5 +35,5 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/opensource/context-clipper"
-Repository = "https://github.com/opensource/context-clipper.git"
+Homepage = "https://github.com/lalPratheesh/context-clipper"
+Repository = "https://github.com/lalPratheesh/context-clipper.git"
